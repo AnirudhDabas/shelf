@@ -129,7 +129,7 @@ Failed checks are logged with `verdict: "checks_failed"` without touching the st
 
 ## Optimization trace
 
-See [docs/optimization-trace-example.md](docs/optimization-trace-example.md) for a worked example with 12 real experiments, before/after diffs, and score deltas.
+See [the example optimization trace](docs/optimization-trace-example.md) for 12 illustrative experiments with before/after diffs and example score changes.
 
 ## shelf eval — evaluating the loop itself
 
